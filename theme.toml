@@ -1,0 +1,372 @@
+# Dunes: a surreal dune sea, by day and by night.
+# "omarchy theme mode toggle" changes the time of day.
+#
+# Three ideas carry the look:
+#   1. A thin ring of light, as around the black sun of Eclipse.
+#   2. A low light, so each surface has a long and soft shadow.
+#   3. Movement that settles like sand: a quick start and a long, calm end.
+[theme]
+name = "Dunes"
+description = "A surreal dune sea, by day and by night"
+mode = "dark"
+
+# Night: the shadow side of the dune, with the last light on the crest.
+# Each color is a material of the desert. There is no pure red, blue or purple.
+[dark.colors]
+accent = "#f7a860"
+selection = "#4f2a2b"
+muted = "#937574"
+background = "#190e14"
+dark_background = "#11080d"
+darker_background = "#090407"
+lighter_background = "#2e1c24"
+foreground = "#eadecb"
+dark_foreground = "#c6ad9d"
+light_foreground = "#f3eada"
+bright_foreground = "#faf5e9"
+red = "#dd6f4f"            # fired clay
+yellow = "#edd080"         # dune gold
+orange = "#f5905c"         # ember
+green = "#b4b878"          # dry grass
+cyan = "#a8c1aa"           # sage after rain
+blue = "#a9b2ba"           # stone in haze
+magenta = "#dfa596"        # rose sandstone
+brown = "#9d7055"          # wet sand
+bright_red = "#f0916f"
+bright_yellow = "#f9e4a3"
+bright_green = "#cfd29a"
+bright_cyan = "#c7dbc6"
+bright_blue = "#c9d0d5"
+bright_magenta = "#f0c3b6"
+
+# Day: bleached sand, with the shadow of the dune as ink.
+[light.colors]
+accent = "#af5028"
+selection = "#eacbab"
+muted = "#957b72"
+background = "#f6edde"
+dark_background = "#f0e5d3"
+darker_background = "#e8dac5"
+lighter_background = "#e7d4bd"
+foreground = "#3e2732"
+dark_foreground = "#6f5256"
+light_foreground = "#331d28"
+bright_foreground = "#22111a"
+red = "#a8371c"
+yellow = "#8f6a1c"
+orange = "#b65a18"
+green = "#66692a"
+cyan = "#446f60"
+blue = "#4c6478"
+magenta = "#94565a"
+brown = "#794e33"
+bright_red = "#8c2a12"
+bright_yellow = "#775612"
+bright_green = "#52551f"
+bright_cyan = "#335a4d"
+bright_blue = "#3a5063"
+bright_magenta = "#7b4347"
+
+# Windows: air between them, one thin ring, round corners like a worn stone.
+[hyprland]
+gaps_in = 6
+gaps_out = 16
+border_size = 1
+rounding = 16
+rounding_power = 3
+active_border = "accent orange selection lighter_background 48deg"
+inactive_border = "lighter_background"
+active_opacity = 1.0
+inactive_opacity = 0.95
+
+# Glass that takes the warmth of the picture, without grain or grey.
+[hyprland.blur]
+enabled = true
+size = 9
+passes = 3
+noise = 0.006
+contrast = 1.0
+brightness = 0.82
+vibrancy = 0.22
+vibrancy_darkness = 0.35
+
+[light.hyprland.blur]
+brightness = 1.05
+contrast = 0.94
+vibrancy = 0.14
+vibrancy_darkness = 0.0
+
+[hyprland.shadow]
+enabled = true
+range = 64
+render_power = 4
+offset = [8, 26]
+scale = 0.98
+color = "#0b0609b8"
+color_inactive = "#0b06095c"
+
+[light.hyprland.shadow]
+color = "#5b3f5e42"
+color_inactive = "#5b3f5e1f"
+
+# Speeds are in tenths of a second.
+[hyprland.animations]
+windows = { speed = 4.2, curve = [0.16, 1.0, 0.3, 1.0], style = "popin 95%" }
+windowsIn = { speed = 4.2, curve = [0.16, 1.0, 0.3, 1.0], style = "popin 95%" }
+windowsOut = { speed = 2.4, curve = [0.4, 0.0, 0.8, 0.4], style = "popin 97%" }
+windowsMove = { speed = 4.6, curve = [0.22, 1.0, 0.36, 1.0], style = "slide" }
+workspaces = { speed = 5.2, curve = [0.22, 1.0, 0.36, 1.0], style = "slidefade" }
+specialWorkspace = { speed = 4.6, curve = [0.22, 1.0, 0.36, 1.0], style = "slidevert" }
+layersIn = { speed = 3.4, curve = [0.16, 1.0, 0.3, 1.0], style = "popin 98%" }
+layersOut = { speed = 2.0, curve = [0.4, 0.0, 0.8, 0.4], style = "fade" }
+fade = { speed = 3.6, curve = [0.33, 1.0, 0.68, 1.0] }
+fadeIn = { speed = 3.2, curve = [0.33, 1.0, 0.68, 1.0] }
+fadeOut = { speed = 2.2, curve = [0.4, 0.0, 0.8, 0.4] }
+fadeSwitch = { speed = 4.6, curve = [0.33, 1.0, 0.68, 1.0] }
+fadeShadow = { speed = 6.0, curve = [0.33, 1.0, 0.68, 1.0] }
+border = { speed = 6.0, curve = [0.33, 1.0, 0.68, 1.0] }
+
+# Tabs of a window group: only text and a thin line of light.
+[hyprland.groupbar]
+enabled = true
+render_titles = true
+gradients = false
+font_size = 11
+height = 20
+indicator_height = 2
+indicator_gap = 4
+gaps_in = 6
+gaps_out = 6
+text_color = "foreground"
+text_color_inactive = "dark_foreground"
+active_color = "accent"
+inactive_color = "lighter_background"
+
+[terminal]
+opacity = 0.92
+blur = true
+
+[light.terminal]
+opacity = 0.95
+
+# All surfaces are one family: the same fill, the same ring and the same shadow.
+[shell.controls]
+normal_color = "foreground"
+normal_fill_alpha = 0.035
+normal_border = "muted"
+normal_border_width = 1
+normal_border_alpha = 0.38
+hover_cursor_color = "accent"
+hover_cursor_fill_alpha = 0.10
+hover_cursor_border = "accent"
+hover_cursor_border_width = 1
+hover_cursor_border_alpha = 0.42
+focus_color = "accent"
+focus_fill_alpha = 0.12
+focus_border = "accent"
+focus_border_width = 1
+focus_border_alpha = 0.85
+selected_color = "accent"
+selected_fill_alpha = 0.18
+selected_border = "accent"
+selected_border_width = 1
+selected_border_alpha = 0.50
+pressed_fill_alpha = 0.26
+field_border = "muted"
+field_focus_border = "accent"
+selection_color = "accent"
+selection_fill_alpha = 0.32
+
+[shell.spacing]
+panel_padding = 20
+popup_padding = 16
+popup_row_height = 30
+row_padding_x = 14
+
+[shell.menu]
+background = "background dark_background 90deg"
+background_alpha = 0.97
+text = "foreground"
+border = "accent orange selection lighter_background 48deg"
+border_width = 1
+border_alpha = 0.85
+scrim = "darker_background"
+scrim_alpha = 0.46
+selected_background = "selection"
+selected_background_alpha = 0.92
+selected_text = "accent"
+selected_border = "accent"
+selected_border_width = 1
+selected_border_alpha = 0.30
+shadow_color = "darker_background"
+shadow_alpha = 0.60
+shadow_blur = 56
+shadow_offset_x = 6
+shadow_offset_y = 20
+
+[shell.launcher]
+background = "background"
+background_alpha = 0.97
+text = "foreground"
+border = "accent orange selection lighter_background 48deg"
+border_width = 1
+border_alpha = 0.85
+scrim = "darker_background"
+scrim_alpha = 0.46
+selected_background = "selection"
+selected_background_alpha = 0.92
+selected_text = "accent"
+selected_border = "accent"
+selected_border_width = 1
+selected_border_alpha = 0.30
+
+[shell.popups]
+background = "background dark_background 90deg"
+background_alpha = 0.97
+text = "foreground"
+border = "accent orange selection lighter_background 48deg"
+border_width = 1
+border_alpha = 0.85
+shadow_color = "darker_background"
+shadow_alpha = 0.60
+shadow_blur = 56
+shadow_offset_x = 6
+shadow_offset_y = 20
+
+[shell.notifications]
+background = "background"
+background_alpha = 0.97
+text = "foreground"
+border = "accent orange selection lighter_background 48deg"
+border_width = 1
+border_alpha = 0.85
+countdown = "accent"
+shadow_color = "darker_background"
+shadow_alpha = 0.60
+shadow_blur = 56
+shadow_offset_x = 6
+shadow_offset_y = 20
+
+[shell.polkit]
+background = "background"
+background_alpha = 0.97
+text = "foreground"
+text_error = "bright_red"
+accent = "accent"
+border = "accent orange selection lighter_background 48deg"
+border_error = "red"
+border_width = 1
+border_alpha = 0.85
+scrim = "darker_background"
+scrim_alpha = 0.60
+shadow_color = "darker_background"
+shadow_alpha = 0.60
+shadow_blur = 56
+shadow_offset_x = 6
+shadow_offset_y = 20
+
+[shell.tooltip]
+background = "lighter_background"
+background_alpha = 0.98
+text = "foreground"
+border = "muted"
+border_width = 1
+border_alpha = 0.40
+
+[shell.lock]
+background = "background"
+background_alpha = 0.58
+text = "foreground"
+text_error = "bright_red"
+placeholder = "dark_foreground"
+border = "dark_foreground"
+border_active = "accent"
+border_error = "red"
+border_width = 1
+border_alpha = 0.70
+selection = "accent"
+selection_alpha = 0.36
+
+[shell.image_picker]
+text = "foreground"
+selected_border = "accent"
+selected_border_alpha = 1.0
+unselected_border = "foreground"
+unselected_border_alpha = 0.16
+
+[shell.dictation]
+shape = "wave"
+colors = "accent orange yellow"
+
+[shell.omi]
+shape = "halo"
+colors = "accent orange yellow"
+speed = 0.7
+
+# By day the shadows are mauve and light, and the background goes into pale mist.
+[light.shell.menu]
+background = "background dark_background 90deg"
+scrim = "foreground"
+scrim_alpha = 0.30
+selected_text = "bright_foreground"
+shadow_color = "#5b3f5e"
+shadow_alpha = 0.24
+
+[light.shell.launcher]
+scrim = "foreground"
+scrim_alpha = 0.30
+selected_text = "bright_foreground"
+
+[light.shell.popups]
+shadow_color = "#5b3f5e"
+shadow_alpha = 0.24
+
+[light.shell.notifications]
+shadow_color = "#5b3f5e"
+shadow_alpha = 0.24
+
+[light.shell.polkit]
+scrim = "foreground"
+scrim_alpha = 0.36
+text_error = "red"
+shadow_color = "#5b3f5e"
+shadow_alpha = 0.24
+
+[light.shell.lock]
+background = "background"
+background_alpha = 0.72
+text_error = "red"
+
+# The lock screen shows the wallpaper sharp. The time stands in the empty sky on the left.
+[lock]
+blur = false
+position = "left"
+offset = [96, 100]
+widgets = [
+  { id = "clock", position = "left", offset = [90, -78], size = 148, format = "HH:mm", font = "DunesThin.ttf", color = "foreground" },
+  { id = "date", position = "left", offset = [97, 18], size = 22, format = "dddd, d MMMM", font = "DunesText.ttf", color = "accent" },
+]
+
+# The burnt orange is too weak on the pale sand, so the date is dark by day.
+[light.lock]
+widgets = [
+  { id = "clock", position = "left", offset = [90, -78], size = 148, format = "HH:mm", font = "DunesThin.ttf", color = "foreground" },
+  { id = "date", position = "left", offset = [97, 18], size = 22, format = "dddd, d MMMM", font = "DunesText.ttf", color = "foreground" },
+]
+
+[cursors]
+name = "Kite"
+
+[branding]
+about = "logo.svg"
+screensaver = "logo.svg"
+
+[keyboard]
+color = "accent"
+
+# The browser makes its toolbar from this color. Umber gives sand, plum gives purple.
+[browser]
+color = "#2a1a10"
+
+[light.browser]
+color = "background"
